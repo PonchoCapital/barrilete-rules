@@ -1,6 +1,6 @@
 ---
 id: handoff-con-bk-handoff
-status: accepted
+status: deprecated
 origin: observed
 applies_to: "*"
 scope: "*"
@@ -12,6 +12,8 @@ Para dejar un resumen para seguir en otra sesión, corré `bk handoff` y seguí 
 
 ## Por qué
 Salió de desvíos reales de agentes y la persona la aprobó (lección aceptada de `bk learn`).
+
+Deprecada el 2026-12-21: [ADR-012 del kit](https://github.com/lautioliver/barrilete-kit/blob/main/docs/decisions/kit/ADR-012-agent-memory-and-learning-on-orca.md) (D1) deprecó bk-shell y `bk handoff` no tiene sucesor. La persona decidió deprecarla y no reescribirla para Orca (lautioliver/barrilete-rules#12). No se inyecta y queda acá para que no se vuelva a proponer.
 
 ## Evidencia
 - 2026-11-05: el resumen de #262 que se pegó para abrir esta sesión no tenía sesión, rama ni cuenta, y no quedó en ningún archivo.
