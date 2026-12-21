@@ -10,7 +10,7 @@ severity: suggestion
 Para cada camino nuevo (modo, rol, flag), revisá quién lo dispara y qué pasa si falta un dato.
 
 ## Por qué
-Retirada en el vault de `bk learn`: no se inyecta y queda acá para que no se vuelva a proponer.
+Retirada en el vault de lecciones de los agentes: no se inyecta y queda acá para que no se vuelva a proponer.
 
 ## Evidencia
 Migrada con cuerpo mínimo: sin evidencias ni rutas del vault (este repo es público).
