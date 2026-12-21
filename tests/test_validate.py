@@ -131,6 +131,11 @@ class Validador(unittest.TestCase):
         rc, out = correr(base(con(status="deprecated", accepted=None)))
         self.assertEqual(rc, 0, out)
 
+    def test_applies_to_coordinador_y_encargado_pasan(self):
+        for valor in ("[coordinador]", "[encargado]", "[implementer, reviewer, coordinador, encargado]"):
+            with self.subTest(applies_to=valor):
+                self.pasa(base(con(applies_to=valor)))
+
     def test_scope_mezcla_asterisco(self):
         self.rechaza(base(con(scope='["*", barrilete-kit]')), "mezcla")
 

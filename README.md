@@ -19,7 +19,7 @@ Un archivo `rules/<id>.md`. Arriba, el frontmatter; abajo, en una línea la regl
 | `id` | slug en minúsculas, igual al nombre del archivo; sin números secuenciales |
 | `status` | `proposed`, `accepted` o `deprecated`. Solo `accepted` se inyecta |
 | `origin` | `observed`, `human` o `general`. `general` solo con `classes` o `check` |
-| `applies_to` | roles (`implementer`, `reviewer`…) o `"*"` |
+| `applies_to` | roles (`implementer`, `reviewer`, `coordinador`, `encargado`…) o `"*"`. `coordinador` y `encargado` son los bots de Orca (ADR-010 y ADR-009 del kit); sus instaladores copian las reglas de su rol a su `SOUL.md` (ADR-012 D7) |
 | `scope` | `"*"` o repos (`barrilete-kit`) |
 | `classes` | ids de `classes.yml` (puede ser `[]`) |
 | `check` | opcional: id de un check del kit. Con `check` va `fail_message` |
