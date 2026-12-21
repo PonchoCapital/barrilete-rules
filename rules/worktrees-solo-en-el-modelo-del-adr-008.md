@@ -2,7 +2,7 @@
 id: worktrees-solo-en-el-modelo-del-adr-008
 status: accepted
 origin: observed
-applies_to: [implementer, reviewer]
+applies_to: [implementer, reviewer, encargado]
 scope: "*"
 classes: []
 severity: fix

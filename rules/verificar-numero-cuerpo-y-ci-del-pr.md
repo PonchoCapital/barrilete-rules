@@ -2,7 +2,7 @@
 id: verificar-numero-cuerpo-y-ci-del-pr
 status: accepted
 origin: observed
-applies_to: [implementer]
+applies_to: [implementer, encargado, coordinador]
 scope: "*"
 classes: [pr-metadata, ci-claim]
 severity: fix
