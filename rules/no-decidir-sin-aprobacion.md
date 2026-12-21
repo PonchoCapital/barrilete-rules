@@ -2,7 +2,7 @@
 id: no-decidir-sin-aprobacion
 status: accepted
 origin: observed
-applies_to: [implementer]
+applies_to: [implementer, encargado, coordinador]
 scope: "*"
 classes: [undecided-decision]
 severity: fix

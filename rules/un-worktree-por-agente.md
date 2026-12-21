@@ -2,7 +2,7 @@
 id: un-worktree-por-agente
 status: accepted
 origin: human
-applies_to: [implementer]
+applies_to: [implementer, encargado]
 scope: [barrilete-kit]
 classes: []
 severity: suggestion
