@@ -13,7 +13,7 @@ fail_message: "El cuerpo del PR no coincide con la rama (red commit, casos, cant
 Antes de pedir review, regenerá los números del cuerpo del PR (casos, commits, SHA) desde la última corrida; no los copies de una anterior.
 
 ## Por qué
-Salió de desvíos reales de agentes y la persona la aprobó (lección aceptada de `bk learn`).
+Salió de desvíos reales de agentes y la persona la aprobó (lección aceptada del aprendizaje de los agentes).
 
 ## Evidencia
-Origen: lección `lessons/hallazgo-de-review-metadatos-del-pr.md` del vault de `bk learn`, aceptada el 2026-11-04.
+Origen: lección `lessons/hallazgo-de-review-metadatos-del-pr.md` del vault de lecciones de los agentes, aceptada el 2026-11-04.
